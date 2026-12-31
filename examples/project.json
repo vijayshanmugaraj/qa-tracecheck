@@ -1,0 +1,12 @@
+{
+  "requirements": [
+    {"id":"REQ-001","title":"Create a task"},
+    {"id":"REQ-002","title":"Mark a task complete"},
+    {"id":"REQ-003","title":"Prevent empty titles"}
+  ],
+  "tests": [
+    {"id":"TC-001","title":"Create valid task","requirements":["REQ-001"],"status":"pass"},
+    {"id":"TC-002","title":"Complete created task","requirements":["REQ-002"],"status":"fail"},
+    {"id":"TC-003","title":"Create and complete in one session","requirements":["REQ-001","REQ-002"],"status":"pass"}
+  ]
+}
