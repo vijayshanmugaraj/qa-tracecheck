@@ -1,0 +1,11 @@
+{
+  "name": "qa-tracecheck",
+  "version": "0.1.0",
+  "description": "Dependency-free traceability and test evidence reporting for software QA",
+  "private": true,
+  "type": "module",
+  "bin": {"qa-tracecheck": "./src/cli.mjs"},
+  "scripts": {"test": "node --test", "report": "node src/cli.mjs examples/project.json"},
+  "engines": {"node": ">=20"},
+  "license": "MIT"
+}
